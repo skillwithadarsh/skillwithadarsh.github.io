@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "com.bloodyecho.app", "sha256_cert_fingerprints": ["BD:65:C1:44:DF:7D:84:83:A9:C1:24:F0:8D:C5:C6:7B:EA:6F:E0:6E:06:F6:87:5E:0D:24:B9:6A:FA:CE:EE:84"]}}]
